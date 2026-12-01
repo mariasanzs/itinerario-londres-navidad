@@ -97,15 +97,26 @@ h3{font-size:1.05rem;line-height:1.25;margin:0 0 4px}
 .footer p{font-size:.84rem;margin-top:4px}
 @media(max-width:700px){.info-grid,.checks{grid-template-columns:1fr}.wrap{width:calc(100% - 26px)}.panel{padding:16px}.hero{padding:34px 0 26px}}
 @media print{.nav{display:none}.stop,.panel{box-shadow:none;break-inside:avoid}.hero{print-color-adjust:exact}.wrap{width:100%}}
+
+/* Mobile-first refinements and expandable information */
+details.more{margin-top:9px;border-top:1px solid var(--line);padding-top:8px}
+details.more summary{cursor:pointer;color:var(--gr);font-weight:750;font-size:.88rem;list-style:none}
+details.more summary::-webkit-details-marker{display:none}
+details.more summary:after{content:"＋";float:right;font-weight:900}
+details.more[open] summary:after{content:"−"}
+details.more .extra{padding:8px 0 2px;color:#56667d;font-size:.88rem}
+.stop h3{display:flex;gap:7px;align-items:flex-start}
+.mobile-note{font-size:.84rem;color:var(--muted)}
+.check-note{background:#edf6ff;border:1px solid #c9e0f4;border-radius:12px;padding:12px 14px;margin:10px 0}
+
 </style>
 </head>
 <body>
 <header class="hero">
  <div class="wrap">
   <div class="eyebrow">Viaje en grupo · 4 adultos</div>
-  <h1>Londres<br><span>2026</span></h1>
-  <p>Viernes 4 – lunes 7 de diciembre · 3 noches</p>
-  <div class="hero-photo"><img alt="Tower Bridge al atardecer" src="https://commons.wikimedia.org/wiki/Special:FilePath/Tower_Bridge_London_Dusk_Feb_2006.jpg?width=1600" onerror="this.style.display='none'"></div>
+  <h1>Londres<br><span>4–7 diciembre 2026</span></h1>
+  <p>Viernes 4 – lunes 7 de diciembre · 4 adultos · 3 noches</p>
  </div>
 </header>
 <nav class="nav"><div class="wrap">
@@ -114,133 +125,110 @@ h3{font-size:1.05rem;line-height:1.25;margin:0 0 4px}
 
 <main class="wrap">
 <section id="viaje" class="panel">
- <h2>Vuelos y alojamiento</h2>
+ <h2>✈️ Vuelos y alojamiento</h2>
  <div class="info-grid">
-  <div class="info flight">
-   <div class="k">Ida · viernes 4 de diciembre</div>
-   <div class="big">11:50 → 13:45</div>
-   <strong>easyJet EZY8070</strong>
-   <p>Málaga (AGP) → Londres Gatwick (LGW)</p>
-  </div>
-  <div class="info flight">
-   <div class="k">Vuelta · lunes 7 de diciembre</div>
-   <div class="big">16:40 → 20:35</div>
-   <strong>easyJet EZY8075</strong>
-   <p>Londres Gatwick (LGW) → Málaga (AGP)</p>
-  </div>
-  <div class="info hotel">
-   <div class="k">Alojamiento · 3 noches</div>
-   <strong>St David’s Hotels</strong>
-   <p>14–20 Norfolk Square, Paddington, London W2 1RS</p>
-   <p>Check-in desde 14:00 · Check-out 10:30 · Guardan maletas</p>
-   <div class="links"><a href="https://www.stdavidshotels.com/" target="_blank" rel="noopener">Web del hotel ↗</a> · <a href="https://www.google.com/maps/search/?api=1&query=St+David%27s+Hotels+14-20+Norfolk+Square+London" target="_blank" rel="noopener">Ver ubicación ↗</a></div>
-  </div>
-  <div class="info">
-   <div class="k">Traslados</div>
-   <strong>Viernes · Gatwick → hotel</strong>
-   <p>Llegada al hotel ~15:30–16:30.</p>
-   <strong style="margin-top:10px">Lunes · hotel → Gatwick</strong>
-   <p>Recoger maletas y salir ~12:30; en el aeropuerto ~14:00–14:15.</p>
-  </div>
+  <div class="info flight"><div class="k">Ida · viernes 4</div><div class="big">11:50 → 13:45</div><strong>easyJet · EZY8070</strong><p>Málaga (AGP) → Gatwick (LGW)</p></div>
+  <div class="info flight"><div class="k">Vuelta · lunes 7</div><div class="big">16:40 → 20:35</div><strong>easyJet · EZY8075</strong><p>Gatwick (LGW) → Málaga (AGP)</p></div>
+  <div class="info hotel"><div class="k">🏨 Hotel · 3 noches</div><strong>St David’s Hotels</strong><p>14–20 Norfolk Square, Paddington, London W2 1RS</p><p>Check-in desde 14:00 · Check-out 10:30 · Guardan equipaje</p><div class="links"><a href="https://www.stdavidshotels.com/" target="_blank" rel="noopener">Web del hotel</a> · <a href="https://www.google.com/maps/search/?api=1&query=St+David%27s+Hotels+14-20+Norfolk+Square+London" target="_blank" rel="noopener">Mapa</a></div></div>
+  <div class="info"><div class="k">Traslados</div><strong>Viernes · Gatwick → Paddington</strong><p>Previsión de llegada al hotel: 15:30–16:30.</p><strong>Lunes · Paddington → Gatwick</strong><p>Recoger maletas y salir aprox. 12:15–12:30. Vuelo 16:40; confirmar trayecto y margen.</p></div>
  </div>
+ <div class="note"><strong>Transporte en Londres:</strong> podéis pagar con la misma tarjeta contactless o móvil en metro y bus. No hace falta comprar una Oyster para una estancia corta; usad siempre el mismo medio de pago por persona. El sistema calcula las tarifas y aplica límites diarios cuando corresponda. En Gatwick, seguid las señales de tren hacia Londres y elegid servicio según destino/horario; no es metro desde el aeropuerto.</div>
 </section>
 
 <section class="panel">
- <div class="map">
-  <div><h2>Mi mapa de Londres</h2><p>Sitios guardados de mi viaje anterior, por si queréis añadir paradas.</p></div>
-  <a class="btn" href="https://maps.app.goo.gl/M45XyxUHPU9rMBWq8?g_st=i" target="_blank" rel="noopener">Abrir en Google Maps ↗</a>
- </div>
+ <div class="map"><div><h2>📍 Mapa personal de Londres</h2><p>Mapa guardado de un viaje anterior. Tiene tiendas, restaurantes y lugares para fotos que quizá os apetezca visitar si os quedan cerca; no son paradas obligatorias.</p></div>
+ <a class="btn" href="https://maps.app.goo.gl/M45XyxUHPU9rMBWq8?g_st=i" target="_blank" rel="noopener">Abrir mapa guardado</a></div>
+ <p class="mobile-note" style="margin-top:10px">Por ahora se abre en Google Maps (mejor que incrustarlo, especialmente en móvil). Si algún día se convierte en un Google My Maps público, se podrá integrar dentro de la web.</p>
 </section>
 
-<section class="day" id="viernes">
- <div class="day-head"><div class="kicker">Día 1 · llegada</div><h2>Viernes 4 · Paddington y Mayfair</h2></div>
- <div class="timeline">
-  <article class="stop"><div class="time">13:45</div><h3>Aterrizaje en Gatwick</h3><p>Equipaje y traslado a Londres.</p></article>
-  <article class="stop"><div class="time">15:30–16:30</div><h3>Hotel en Paddington</h3><p>Dejar maletas y check-in.</p></article>
-  <article class="stop"><div class="time">16:30–17:30</div><h3>Paddington y Hyde Park</h3><p>Paseo suave para situarse.</p></article>
-  <article class="stop optional"><div class="time">Tarde · opcional</div><h3>Winter Wonderland</h3><p>Luces, puestos y atracciones en Hyde Park (1,5–2 h).</p><span class="chip">Pendiente: confirmar con los padres</span><div class="links"><a href="https://hydeparkwinterwonderland.com/" target="_blank" rel="noopener">Web oficial ↗</a></div></article>
-  <article class="stop"><div class="time">19:00–20:00</div><h3>Cena en Mercato Mayfair</h3><p>Food hall en una antigua iglesia; cada uno elige su puesto.</p><div class="links"><a href="https://mercatometropolitano.com/locations/mayfair/" target="_blank" rel="noopener">Web oficial ↗</a></div></article>
- </div>
+<section class="day" id="viernes"><div class="day-head"><div class="kicker">Día 1 · llegada</div><h2>Viernes 4 · Paddington, Hyde Park y Navidad</h2></div>
+<div class="timeline">
+ <article class="stop"><div class="time">13:45 · llegada</div><h3>🛬 Gatwick → Paddington</h3><p>Recoged equipaje y trasladaros al hotel.</p><details class="more"><summary>Consejo de transporte</summary><div class="extra">Gatwick no está conectado al metro. Buscad trenes hacia Londres y escoged la opción que mejor encaje con Paddington (a menudo conviene llegar a una estación central y enlazar). En metro y bus, contactless: una tarjeta o móvil por viajero, y usad el mismo dispositivo al entrar y salir. No compréis una tarjeta de transporte por adelantado para esta visita corta.</div></details></article>
+ <article class="stop"><div class="time">15:30–16:30 · aproximado</div><h3>🏨 Hotel en Paddington</h3><p>Check-in, dejar maletas y organizarse.</p><details class="more"><summary>Un poco sobre Paddington</summary><div class="extra">Zona práctica y bien conectada, alrededor de la estación histórica de Paddington. El nombre también se asocia al famoso oso Paddington; por la zona hay referencias y recuerdos del personaje. Norfolk Square es una placita residencial tranquila junto al hotel.</div></details></article>
+ <article class="stop"><div class="time">16:30–17:30 · paseo</div><h3>🌳 Paddington y Hyde Park</h3><p>Paseo cercano, según la hora y energía. Hyde Park es uno de los grandes parques reales de Londres.</p><details class="more"><summary>Qué saber</summary><div class="extra">Hyde Park fue originalmente un terreno de caza real y hoy es uno de los parques más conocidos de la ciudad. En diciembre, la luz cae temprano: este paseo es una toma de contacto, no hace falta recorrer el parque entero.</div></details></article>
+ <article class="stop"><div class="time">18:00–19:00 · entrada confirmada</div><h3>🎄 Winter Wonderland</h3><p>Entrada válida para acceder entre las 18:00 y las 19:00. Plan aproximado: 1,5–2 horas, según ganas.</p><div class="links"><a href="https://hydeparkwinterwonderland.com/" target="_blank" rel="noopener">Web oficial</a></div><details class="more"><summary>Consejos para la visita</summary><div class="extra">Es una gran feria navideña en Hyde Park: puestos, comida, atracciones y ambiente. Está muy concurrida; acordad un punto de encuentro si os separáis y llevad el ticket descargado.</div></details></article>
+ <article class="stop"><div class="time">Después · cena flexible</div><h3>⛪ Mercato Mayfair</h3><p>Food hall dentro de una antigua iglesia, con puestos variados y un interior bonito. Es una sugerencia por cercanía a Winter Wonderland y por el edificio; si no os convence, buscad un pub cercano.</p><details class="more"><summary>Sobre el lugar y el barrio</summary><div class="extra">Está en Mayfair, uno de los barrios elegantes del West End, conocido por sus plazas, hoteles y tiendas. Mercato ocupa la antigua iglesia de St Mark: las vidrieras y la arquitectura son parte del atractivo, además de la comida.</div></details><div class="links"><a href="https://mercatometropolitano.com/locations/mayfair/" target="_blank" rel="noopener">Web oficial</a></div></article>
+</div></section>
+
+<section class="day" id="sabado"><div class="day-head"><div class="kicker">Día 2 · centro y West End</div><h2>Sábado 5 · Museo, Westminster y luces</h2></div>
+<div class="timeline">
+ <article class="stop"><div class="time">Mañana · hora de ruta orientativa 10:00–11:30</div><h3>🏛️ British Museum</h3><p>Gran Patio, Piedra Rosetta (sala 4), Egipto y momias (salas 62–63); Partenón (sala 18) si da tiempo. Gratis.</p><details class="more"><summary>Entrada reservada y curiosidades</summary><div class="extra">Tenéis reserva para las 11:50, pero es solo para asegurar la entrada; el planning propone ir antes, alrededor de las 10:00, si las condiciones de la reserva lo permiten. Revisad el ticket por si exige respetar estrictamente la franja. La Piedra Rosetta permitió a los estudiosos descifrar jeroglíficos al comparar tres escrituras. La visita es selectiva: no intentéis recorrer todo el museo.</div></details><div class="links"><a href="https://www.britishmuseum.org/visit" target="_blank" rel="noopener">Información oficial</a></div></article>
+ <article class="stop"><div class="time">Después · paseo</div><h3>Covent Garden → Seven Dials → Neal’s Yard</h3><p>Plaza, calles peatonales, patios y tiendas. Neal’s Yard es un rincón pequeño y colorido.</p><details class="more"><summary>Qué mirar por el camino</summary><div class="extra">Covent Garden tiene un antiguo mercado cubierto y suele haber músicos callejeros. Seven Dials es un cruce de siete calles que convergen en una columna; la zona tiene boutiques, cafés y escaparates.</div></details></article>
+ <article class="stop"><div class="time">Comida · objetivo 13:00</div><h3>🍴 Comer por Covent Garden / Seven Dials</h3><p>La comida se plantea sobre la 13:00 para no retrasar el resto del día. Seven Dials Market es una alternativa de food hall si apetece variedad.</p><details class="more"><summary>Alternativa rápida</summary><div class="extra">Si el paseo se alarga, elegid algo informal por Seven Dials o Covent Garden y seguid. No es necesario entrar en el mercado gastronómico si preferís un pub o café.</div></details><div class="links"><a href="https://www.sevendialsmarket.com/" target="_blank" rel="noopener">Seven Dials Market</a></div></article>
+ <article class="stop"><div class="time">Primera hora de la tarde</div><h3>🎨 Trafalgar Square y National Gallery</h3><p>La colección permanente es gratuita. Entrada reservada a las 13:15 para asegurar acceso, pero el planning mantiene la visita después de comer; comprobad en el ticket si la franja es obligatoria.</p><details class="more"><summary>Nota sobre la reserva</summary><div class="extra">La reserva de las 13:15 se ha hecho para disponer de entrada, no para fijar el horario del recorrido. Si el acceso requiere esa franja, adaptad la parada y priorizad una visita breve a las salas que os interesen.</div></details><div class="links"><a href="https://www.nationalgallery.org.uk/visiting/plan-your-visit" target="_blank" rel="noopener">Información oficial</a></div></article>
+ <article class="stop"><div class="time">Tarde</div><h3>Whitehall → Horse Guards → Westminster</h3><p>Downing Street desde el exterior, Big Ben, Parlamento y Westminster Abbey por fuera.</p><details class="more"><summary>Contexto</summary><div class="extra">Whitehall concentra edificios de gobierno. Big Ben es el nombre de la gran campana, aunque se usa popularmente para la torre del reloj (Elizabeth Tower). La Abadía es uno de los lugares clave de coronaciones y ceremonias reales.</div></details></article>
+ <article class="stop"><div class="time">Continuación</div><h3>🌳 St James’s Park → Buckingham Palace</h3><p>Travesía por el parque hasta el palacio y fotos del exterior.</p><details class="more"><summary>Un detalle del parque</summary><div class="extra">St James’s Park es uno de los parques reales más antiguos; el lago y sus aves, especialmente los pelícanos, son conocidos. El palacio es la residencia oficial londinense del monarca, aunque no siempre está ocupado.</div></details></article>
+ <article class="stop"><div class="time">Desde el atardecer · flexible</div><h3>🛍️ Regent Street → Carnaby → Oxford Street → Soho</h3><p>Luces, compras, escaparates y tiempo libre. Si queréis una tienda emblemática, podéis acercaros a Selfridges en Oxford Street; Hamleys está en Regent Street.</p><details class="more"><summary>Tiendas y puntos destacados</summary><div class="extra">Selfridges (Oxford Street) es un gran almacén histórico, muy conocido por sus escaparates navideños. Hamleys, en Regent Street, es una juguetería icónica de varias plantas. Carnaby Street destaca por boutiques y decoración; Soho es buena zona para acabar la tarde-noche. Leicester Square Christmas Market puede añadirse como parada de ambiente y puestos festivos.</div></details></article>
+ <article class="stop"><div class="time">Parada navideña · si encaja</div><h3>🎄 Leicester Square Christmas Market</h3><p>Mercadillo navideño en pleno West End, entre las tiendas, teatros y Chinatown. Se puede visitar de paso, sin convertirlo en una parada larga.</p><details class="more"><summary>Información</summary><div class="extra">El mercado estacional está previsto en estas fechas; suele haber puestos y ambiente festivo en la plaza. Si el recorrido se alarga, podéis dejarlo para el domingo por la noche o pasar solo a verlo.</div></details></article>
+</div>
+<div class="note">Las reservas del British Museum (11:50) y National Gallery (13:15) son para asegurar entradas. El horario del planning es orientativo y se mantiene; revisad las condiciones de cada ticket para confirmar si permiten acceder fuera de la franja reservada.</div>
 </section>
 
-<section class="day" id="sabado">
- <div class="day-head"><div class="kicker">Día 2 · centro y West End</div><h2>Sábado 5 · Museo, Westminster y luces</h2></div>
- <div class="photo"><img loading="lazy" alt="Palacio de Westminster de noche" src="https://commons.wikimedia.org/wiki/Special:FilePath/Palace_of_Westminster,_London_-_Feb_2007.jpg?width=1600" onerror="this.parentNode.style.display='none'"><span>Westminster</span></div>
- <div class="timeline">
-  <article class="stop"><div class="time">10:00–11:30</div><h3>British Museum</h3><p>Great Court, Piedra Rosetta (sala 4), Egipto (salas 62–63). Gratis; reservar hora.</p><div class="links"><a href="https://www.britishmuseum.org/visit" target="_blank" rel="noopener">Reservar ↗</a></div></article>
-  <article class="stop"><div class="time">11:30–12:30</div><h3>Covent Garden → Seven Dials → Neal’s Yard</h3><p>Paseo a pie por plaza, mercado y patios.</p></article>
-  <article class="stop optional"><div class="time">12:30–13:15 · opcional</div><h3>Seven Dials Market</h3><p>Food hall para comer algo.</p><div class="links"><a href="https://www.sevendialsmarket.com/" target="_blank" rel="noopener">Web oficial ↗</a></div></article>
-  <article class="stop"><div class="time">13:15–14:15</div><h3>Trafalgar Square y National Gallery</h3><p>Entrada gratuita; decidir allí si entrar.</p><div class="links"><a href="https://www.nationalgallery.org.uk/visiting/plan-your-visit" target="_blank" rel="noopener">Información ↗</a></div></article>
-  <article class="stop"><div class="time">14:15–15:30</div><h3>Whitehall → Horse Guards → Westminster</h3><p>Downing Street, Big Ben, Parlamento y la Abadía por fuera.</p></article>
-  <article class="stop"><div class="time">15:30–16:30</div><h3>St James’s Park → Buckingham Palace</h3><p>Paseo y fotos con la última luz (atardece sobre las 16:00); sin visita interior.</p></article>
-  <article class="stop"><div class="time">Desde 16:30</div><h3>Regent St → Carnaby → Oxford St → Soho</h3><p>Luces navideñas, compras y cena libre.</p></article>
- </div>
- <div class="note">Tramos largos: bus o metro sin problema (Westminster, Green Park u Oxford Circus). Si algo se alarga, recortad las calles comerciales.</div>
+<section class="day" id="domingo"><div class="day-head"><div class="kicker">Día 3 · Támesis</div><h2>Domingo 6 · Tower Bridge, Borough y St Paul’s</h2></div>
+<div class="timeline">
+ <article class="stop"><div class="time">Mañana</div><h3>🏰 Tower of London · exterior y Tower Bridge</h3><p>Ver la Torre desde fuera, acercarse al puente y cruzarlo.</p><details class="more"><summary>Contexto y fotos</summary><div class="extra">La Tower of London es una fortaleza histórica vinculada a la monarquía, prisión y custodia de las Joyas de la Corona. Tower Bridge es el puente basculante más reconocible de Londres; cruzarlo ofrece buenas vistas de la ribera y la City.</div></details></article>
+ <article class="stop"><div class="time">Comida · alrededor de 13:00</div><h3>🥙 Borough Market</h3><p>Mercado gastronómico: comida callejera, pan, quesos, dulces y productos. Es la parada principal para comer.</p><details class="more"><summary>Consejos</summary><div class="extra">Puede haber mucha gente el domingo. Elegid puestos, comed y seguid hacia Southwark. Consultad horario de diciembre y puestos que estén abiertos.</div></details><div class="links"><a href="https://boroughmarket.org.uk/visit-us/" target="_blank" rel="noopener">Horario oficial</a></div></article>
+ <article class="stop"><div class="time">Después de comer</div><h3>Southwark Cathedral → Shakespeare’s Globe → Tate Modern (exterior)</h3><p>Paseo junto al río. No hace falta entrar al Tate; disfrutad del entorno y las vistas.</p><details class="more"><summary>Un poco de contexto</summary><div class="extra">Southwark es una de las zonas históricas al sur del río. El Globe es una reconstrucción del teatro asociado a Shakespeare; Tate Modern ocupa una antigua central eléctrica y su edificio es un hito de la ribera.</div></details></article>
+ <article class="stop"><div class="time">Paseo destacado</div><h3>🌉 Millennium Bridge → St Paul’s Cathedral</h3><p>Pasad por el puente peatonal hacia St Paul’s. Es el tramo recomendado para ver el río, la catedral y el skyline; visita interior opcional.</p><details class="more"><summary>Por qué merece la pena</summary><div class="extra">Millennium Bridge es un puente peatonal moderno que conecta la ribera del Tate Modern con la zona de St Paul’s. La vista de la catedral al acercarse desde el puente es una de las panorámicas más reconocibles de Londres.</div></details></article>
+ <article class="stop optional"><div class="time">Opcional · según entradas</div><h3>🎡 London Eye</h3><p>Se mantiene como opción reservada. Ajustad el paseo para llegar con margen a la hora del ticket; si no todos suben, quienes se queden pueden pasear por la ribera.</p><details class="more"><summary>Nota logística</summary><div class="extra">La ubicación del London Eye queda algo apartada de la ruta Tower Bridge–Borough–St Paul’s. Si la entrada está confirmada, el tramo se reorganiza alrededor de la hora de subida. Si no, el recorrido de río y catedral ya es completo.</div></details><div class="links"><a href="https://www.londoneye.com/" target="_blank" rel="noopener">Web oficial</a></div></article>
+ <article class="stop"><div class="time">Tarde-noche · flexible</div><h3>🍻 Pubs o paseo por la zona</h3><p>Si os apetece, podéis terminar en un pub de la zona; hay muchas opciones con ambiente junto al río. Las recomendaciones quedan al final de la guía.</p></article>
+</div></section>
+
+<section class="day" id="lunes"><div class="day-head"><div class="kicker">Día 4 · regreso</div><h2>Lunes 7 · Notting Hill y vuelta</h2></div>
+<div class="timeline">
+ <article class="stop"><div class="time">Antes de las 10:30</div><h3>🧳 Check-out y maletas</h3><p>Dejad el equipaje guardado en el hotel antes de salir a pasear.</p></article>
+ <article class="stop"><div class="time">Mañana</div><h3>Notting Hill y Portobello Road</h3><p>Calles del barrio, fachadas de colores y paseo por Portobello. El lunes hay menos puestos que el sábado.</p><details class="more"><summary>Qué ver</summary><div class="extra">Lancaster Road tiene casas de colores llamativos. Westbourne Grove es una calle agradable para tiendas, cafeterías y paseo. Portobello es más conocido por su mercado de sábado, pero el barrio conserva su encanto entre semana.</div></details></article>
+ <article class="stop"><div class="time">~12:15–12:30 · flexible</div><h3>Hotel → Gatwick</h3><p>Volver a recoger las maletas y salir hacia el aeropuerto con margen para el vuelo de las 16:40.</p></article>
+ <article class="stop"><div class="time">16:40</div><h3>✈️ Vuelo EZY8075 → Málaga</h3><p>Llegada prevista 20:35.</p></article>
+</div></section>
+
+<section id="extras" class="panel"><h2>🍽️ Comida y pubs recomendados</h2><p>Ideas para tener a mano, no reservas ni obligaciones. Abrid la ubicación y elegid según dónde estéis.</p>
+<div class="info-grid" style="margin-top:12px">
+ <div class="info"><strong>Mercados / comida</strong><p>Borough Market (domingo, comida); Seven Dials Market (food hall); Mercato Mayfair (viernes, edificio y variedad, sugerencia); Leicester Square market (ambiente y puestos).</p></div>
+ <div class="info"><strong>Pubs clásicos</strong><p>The Lamb &amp; Flag (Covent Garden), The Red Lion (Whitehall), The George Inn (Borough).</p></div>
+ <div class="info"><strong>Pubs con ambiente navideño / bonitos</strong><p>The Churchill Arms, The Dog and Bell, The Cadogan Arms, The Holly Bush, The George Inn.</p></div>
+ <div class="info"><strong>Otros pubs sugeridos</strong><p>Anchor Bankside, Ye Olde Cheshire Cheese, The White Swan.</p></div>
+</div>
+<div class="links" style="line-height:2"><strong>Buscar en Google Maps:</strong><br>
+<a href="https://www.google.com/maps/search/?api=1&query=Anchor+Bankside+London" target="_blank" rel="noopener">Anchor Bankside</a> ·
+<a href="https://www.google.com/maps/search/?api=1&query=Ye+Olde+Cheshire+Cheese+London" target="_blank" rel="noopener">Ye Olde Cheshire Cheese</a> ·
+<a href="https://www.google.com/maps/search/?api=1&query=The+White+Swan+London" target="_blank" rel="noopener">The White Swan</a> ·
+<a href="https://www.google.com/maps/search/?api=1&query=The+Churchill+Arms+London" target="_blank" rel="noopener">The Churchill Arms</a> ·
+<a href="https://www.google.com/maps/search/?api=1&query=The+Dog+and+Bell+London" target="_blank" rel="noopener">The Dog and Bell</a> ·
+<a href="https://www.google.com/maps/search/?api=1&query=The+Cadogan+Arms+London" target="_blank" rel="noopener">The Cadogan Arms</a> ·
+<a href="https://www.google.com/maps/search/?api=1&query=The+Holly+Bush+Hampstead+London" target="_blank" rel="noopener">The Holly Bush</a> ·
+<a href="https://www.google.com/maps/search/?api=1&query=The+George+Inn+Borough+London" target="_blank" rel="noopener">The George Inn</a> ·
+<a href="https://www.google.com/maps/search/?api=1&query=The+Lamb+and+Flag+Covent+Garden" target="_blank" rel="noopener">The Lamb &amp; Flag</a> ·
+<a href="https://www.google.com/maps/search/?api=1&query=The+Red+Lion+Whitehall+London" target="_blank" rel="noopener">The Red Lion</a>
+</div>
 </section>
 
-<section class="day" id="domingo">
- <div class="day-head"><div class="kicker">Día 3 · río, luces y noche</div><h2>Domingo 6 · Tower Bridge, South Bank y Chinatown</h2></div>
- <div class="timeline">
-  <article class="stop"><div class="time">10:00–11:00</div><h3>Tower of London · exterior</h3><p>Solo por fuera y paseo junto al río.</p></article>
-  <article class="stop"><div class="time">11:00–11:45</div><h3>Tower Bridge</h3><p>Verlo de cerca y cruzarlo.</p></article>
-  <article class="stop"><div class="time">12:00–13:30</div><h3>Borough Market</h3><p>Comida. El domingo suele cerrar a las 16:00; revisar horario de diciembre.</p><div class="links"><a href="https://boroughmarket.org.uk/visit-us/" target="_blank" rel="noopener">Horarios ↗</a></div></article>
-  <article class="stop"><div class="time">13:30–14:15</div><h3>Southwark Cathedral, Globe y Tate Modern</h3><p>Paseo por Southwark, todo por fuera. Desde el Millennium Bridge se ve St Paul’s.</p></article>
-  <article class="stop"><div class="time">14:15–15:00</div><h3>Paseo por el South Bank</h3><p>Unos 30 min a pie junto al río hasta el London Eye.</p><p class="tip">Si cansa: metro de Southwark a Waterloo (1 parada) y 5 min andando.</p></article>
-  <article class="stop optional"><div class="time">15:00 · opcional</div><h3>London Eye</h3><p>2 pases reservados. Subida con el atardecer (~16:00). Los otros 2 pueden pasear por la orilla.</p><span class="chip">Pendiente: decidir si se mantiene</span><div class="links"><a href="https://www.londoneye.com/" target="_blank" rel="noopener">Web oficial ↗</a></div></article>
-  <article class="stop"><div class="time">15:45–17:00</div><h3>Southbank Centre Winter Market</h3><p>Mercadillo navideño junto al río: vino caliente y puestos. Comprobar que esté abierto esos días.</p></article>
-  <article class="stop"><div class="time">17:00–18:30</div><h3>Waterloo Bridge → Covent Garden</h3><p>Cruzar el puente de noche, con vistas a la City y Westminster, y llegar a Covent Garden con sus luces navideñas.</p><p class="tip">Unos 25 min a pie. Si cansa: bus hasta Strand o Covent Garden.</p></article>
+<section id="checks" class="panel"><h2>✅ Checklist antes de viajar</h2>
+<div class="check-note"><strong>Dinero:</strong> no hace falta llevar efectivo. En Londres se paga prácticamente todo con tarjeta o contactless, incluido transporte. Comprobad que la tarjeta funciona en el extranjero.</div>
+<div class="checks">
+ <div class="group"><h3>Documentos</h3>
+  <label><input type="checkbox"><span>ETA aprobada para los 4</span></label>
+  <label><input type="checkbox"><span>Pasaportes en vigor</span></label>
+  <label><input type="checkbox"><span>Tarjetas de embarque descargadas</span></label>
  </div>
-
- <div class="sub-head"><b>Noche · Chinatown y pubs</b></div>
- <div class="timeline">
-  <article class="stop"><div class="time">18:30–20:30</div><h3>Chinatown · cena</h3><p>Gerrard Street y calles de alrededor, con farolillos y mucho ambiente.</p></article>
-  <article class="stop"><div class="time">20:30–22:30</div><h3>Ruta de pubs</h3><p>Todos a menos de 10 min andando de Chinatown. Los domingos suelen cerrar antes.</p>
-   <div class="pubs">· <a href="https://www.google.com/maps/search/?api=1&query=The+Lamb+and+Flag+Rose+Street+London" target="_blank" rel="noopener">The Lamb &amp; Flag</a> (Covent Garden)<br>· <a href="https://www.google.com/maps/search/?api=1&query=The+Harp+Chandos+Place+London" target="_blank" rel="noopener">The Harp</a> (Charing Cross)<br>· <a href="https://www.google.com/maps/search/?api=1&query=The+Salisbury+St+Martins+Lane+London" target="_blank" rel="noopener">The Salisbury</a> (St Martin’s Lane)<br>· <a href="https://www.google.com/maps/search/?api=1&query=French+House+Dean+Street+Soho+London" target="_blank" rel="noopener">The French House</a> (Soho)</div></article>
-  <article class="stop"><div class="time">Vuelta</div><h3>Al hotel</h3><p>Metro Bakerloo desde Piccadilly Circus u Oxford Circus, directo hasta Paddington.</p></article>
+ <div class="group"><h3>Tarjetas y móvil</h3>
+  <label><input type="checkbox"><span>Tarjeta bancaria y PIN</span></label>
+  <label><input type="checkbox"><span>Roaming / eSIM revisado</span></label>
+  <label><input type="checkbox"><span>Adaptador de enchufe tipo G</span></label>
+  <label><input type="checkbox"><span>Cargadores y powerbank</span></label>
  </div>
- <div class="note"><strong>Si no se mantiene el London Eye:</strong> a las 15:00 cruzar el Millennium Bridge hacia St Paul’s Cathedral (entrada interior opcional) y, sobre las 16:30, ir en bus o metro a Covent Garden para seguir con la noche.</div>
-</section>
-
-<section class="day" id="lunes">
- <div class="day-head"><div class="kicker">Día 4 · regreso</div><h2>Lunes 7 · Notting Hill y vuelta</h2></div>
- <div class="timeline">
-  <article class="stop"><div class="time">Antes de las 10:30</div><h3>Check-out y maletas en recepción</h3><p>Dejar la habitación libre y todas las maletas abajo, en el hotel.</p></article>
-  <article class="stop"><div class="time">Mañana</div><h3>Notting Hill y Portobello Road</h3><p>Casas de colores en Lancaster Road y cafés en Westbourne Grove. Pocos puestos en lunes.</p></article>
-  <article class="stop"><div class="time">~12:30 · flexible</div><h3>Recoger maletas y salir hacia Gatwick</h3><p>Pasar por el hotel y llegar al aeropuerto ~14:00–14:15.</p></article>
-  <article class="stop"><div class="time">16:40</div><h3>Vuelo EZY8075 → Málaga</h3><p>Llegada prevista 20:35.</p></article>
+ <div class="group"><h3>Maleta y básicos</h3>
+  <label><input type="checkbox"><span>Ropa de abrigo e impermeable</span></label>
+  <label><input type="checkbox"><span>Calzado cómodo</span></label>
+  <label><input type="checkbox"><span>Medicinas y artículos personales</span></label>
+  <label><input type="checkbox"><span>Equipaje: máximo 56 × 45 × 25 cm (asas y ruedas incluidas)</span></label>
  </div>
-</section>
-
-<section id="checks" class="panel">
- <h2>Checklist del viaje</h2>
- <div class="checks">
-  <div class="group"><h3>Documentos</h3>
-   <label><input type="checkbox"><span>ETA británica de los 4<small>Solicitarla con antelación</small></span></label>
-   <label><input type="checkbox"><span>Pasaportes en vigor<small>Los 4, con validez para todo el viaje</small></span></label>
-   <label><input type="checkbox"><span>Tarjetas de embarque<small>Check-in online en easyJet</small></span></label>
-   <label><input type="checkbox"><span>Confirmación del hotel</span></label>
-  </div>
-  <div class="group"><h3>Dinero y móvil</h3>
-   <label><input type="checkbox"><span>Tarjeta sin comisiones<small>Pago contactless también en transporte</small></span></label>
-   <label><input type="checkbox"><span>Roaming / eSIM<small>Revisar tarifa de Reino Unido</small></span></label>
-   <label><input type="checkbox"><span>Enchufe tipo G<small>Adaptador británico</small></span></label>
-   <label><input type="checkbox"><span>Cargador y powerbank</span></label>
-  </div>
-  <div class="group"><h3>Reservas y decisiones</h3>
-   <label><input type="checkbox"><span>British Museum<small>Entrada gratuita con hora, sábado</small></span></label>
-   <label><input type="checkbox"><span>London Eye · domingo 15:00<small>2 pases reservados: mantener o cancelar</small></span></label>
-   <label><input type="checkbox"><span>Winter Wonderland<small>Confirmar con los padres</small></span></label>
-   <label><input type="checkbox"><span>Horarios<small>Mercato Mayfair (viernes), Borough Market y Winter Market (domingo)</small></span></label>
-  </div>
-  <div class="group"><h3>Maleta</h3>
-   <label><input type="checkbox"><span>Ropa de abrigo e impermeable</span></label>
-   <label><input type="checkbox"><span>Calzado cómodo para caminar</span></label>
-   <label><input type="checkbox"><span>Líquidos en bolsa y medicinas</span></label>
-   <label><input type="checkbox"><span>Equipaje de cabina según easyJet</span></label>
-  </div>
- </div>
+</div>
+<p class="mobile-note" style="margin-top:10px">El equipaje indicado es la única pieza permitida según la información que me pasaste: revisad la tarifa y la reserva de easyJet antes de viajar.</p>
 </section>
 </main>
+<footer class="footer"><div class="wrap"><strong>Londres · 4–7 diciembre 2026</strong><p>St David’s Hotels · Paddington · 4 adultos</p><p>Horas orientativas, salvo vuelos y entradas confirmadas. Revisad horarios, tickets y transporte cerca de la fecha.</p><p><a href="#viaje">Volver a vuelos y hotel ↑</a></p></div></footer>
+</body></html>
 
 <footer class="footer"><div class="wrap"><strong>Londres · 4–7 diciembre 2026</strong><p>St David’s Hotels · Paddington · 4 adultos</p><p>Fotos: David Iliff, Wikimedia Commons (CC BY-SA) · se necesita conexión para verlas.</p><p><a href="#viaje">Volver a vuelos y alojamiento ↑</a></p></div></footer>
 </body>
